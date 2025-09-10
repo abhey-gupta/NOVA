@@ -15,7 +15,7 @@ brave_search_mcp = MCPToolset(
                 "--transport",
                 "stdio"
             ],
-            env={"BRAVE_API_KEY": "BSApdeGrIdKywjKRDoZNR6XByn8lmQt"}
+            env={"BRAVE_API_KEY": os.getenv("BRAVE_API_KEY", "")},
         )
     )
 )
